@@ -12,8 +12,9 @@ Returns the new status.
 ## Retrieving a timeline
 
 **GET /api/statuses/home**
+**GET /api/statuses/mentions**
 
-Returns statuses, most recent ones first.
+Returns statuses, most recent ones first. Home timeline is statuses from people you follow, mentions timeline is all statuses that mention you.
 
 Query parameters:
 
@@ -32,8 +33,14 @@ Returns the local representation of the followed account.
 
 ## Reblogging and favouriting a status
 
-TODO
+**POST /api/statuses/:id/reblog**
+**POST /api/statuses/:id/favourite**
+
+Returns the target status.
 
 ## Following and unfollowing users
 
-TODO
+**POST /api/accounts/:id/follow**
+**POST /api/accounts/:id/unfollow**
+
+Returns the target user.
