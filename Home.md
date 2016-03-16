@@ -1,1 +1,6 @@
-Welcome to the mastodon wiki!
+Mastodon is a GNU Social-compatible microblogging server.
+
+Getting started:
+
+- [API documentation](https://github.com/Gargron/mastodon/wiki/API)
+- [Testing the API with cURL](https://github.com/Gargron/mastodon/wiki/Testing-with-cURL)
