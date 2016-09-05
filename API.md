@@ -6,8 +6,17 @@ Form data:
 
 - status: The text of the status
 - in_reply_to_id (optional): local ID of the status you want to reply to
+- media_ids (optional): array of media IDs to attach to the status (maximum 4)
 
 Returns the new status.
+
+**POST /api/media**
+
+Form data:
+
+- file: Image to be uploaded
+
+Returns a media object with an ID that can be attached when creating a status (see above)
 
 ## Retrieving a timeline
 
