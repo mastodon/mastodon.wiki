@@ -47,6 +47,12 @@ Returns the local representation of the followed account.
 
 Returns the target status.
 
+## Threads
+
+**GET /api/statuses/:id/context**
+
+Returns ancestors and descendants of the status
+
 ## Following and unfollowing users
 
 **POST /api/accounts/:id/follow**  
