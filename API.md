@@ -62,6 +62,14 @@ Returns users the given user is following.
 
 Returns users the given user is followed by.
 
+** GET /api/accounts/relationships**
+
+Returns relationships (following, followed by, blocking) of the current user to a list of given accounts.
+
+Query parameters:
+
+- id (can be array): Account IDs
+
 ## Reblogging and favouriting a status
 
 **POST /api/statuses/:id/reblog**  
