@@ -88,4 +88,4 @@ Returns ancestors and descendants of the status.
 **POST /api/accounts/:id/follow**  
 **POST /api/accounts/:id/unfollow**
 
-Returns the target user.
+Returns the updated relationship to the user.
