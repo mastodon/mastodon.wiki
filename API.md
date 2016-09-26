@@ -70,9 +70,15 @@ Query parameters:
 
 - id (can be array): Account IDs
 
-## Reblogging and favouriting a status
+## Reblogging a status
 
-**POST /api/statuses/:id/reblog**  
+## Unreblogging a status
+
+## Favouriting a status
+
+## Unfavouriting a status
+
+ 
 **POST /api/statuses/:id/favourite**
 
 Returns the target status.
