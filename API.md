@@ -62,7 +62,7 @@ Returns users the given user is following.
 
 Returns users the given user is followed by.
 
-** GET /api/accounts/relationships**
+**GET /api/accounts/relationships**
 
 Returns relationships (following, followed by, blocking) of the current user to a list of given accounts.
 
@@ -70,16 +70,33 @@ Query parameters:
 
 - id (can be array): Account IDs
 
+## Deleting a status
+
+**DELETE /api/statuses/:id**
+
+Returns an empty object.
+
 ## Reblogging a status
+
+**POST /api/statuses/:id/reblog**
+
+Returns a new status that wraps around the reblogged one.
 
 ## Unreblogging a status
 
+**POST /api/statuses/:id/unreblog**
+
+Returns the status that used to be reblogged.
+
 ## Favouriting a status
+
+**POST /api/statuses/:id/favourite**
+
+Returns the target status.
 
 ## Unfavouriting a status
 
- 
-**POST /api/statuses/:id/favourite**
+**POST /api/statuses/:id/unfavourite**
 
 Returns the target status.
 
