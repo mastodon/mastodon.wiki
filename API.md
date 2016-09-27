@@ -1,6 +1,6 @@
 ## Posting a new status
 
-**POST /api/statuses**
+**POST /api/v1/statuses**
 
 Form data:
 
@@ -10,7 +10,7 @@ Form data:
 
 Returns the new status.
 
-**POST /api/media**
+**POST /api/v1/media**
 
 Form data:
 
@@ -20,8 +20,8 @@ Returns a media object with an ID that can be attached when creating a status (s
 
 ## Retrieving a timeline
 
-**GET /api/statuses/home**  
-**GET /api/statuses/mentions**
+**GET /api/v1/statuses/home**  
+**GET /api/v1/statuses/mentions**
 
 Returns statuses, most recent ones first. Home timeline is statuses from people you follow, mentions timeline is all statuses that mention you.
 
@@ -32,7 +32,7 @@ Query parameters:
 
 ## Following a remote user
 
-**POST /api/follows**
+**POST /api/v1/follows**
 
 Form data:
 
@@ -42,27 +42,27 @@ Returns the local representation of the followed account.
 
 ## Fetching data
 
-**GET /api/statuses/:id**
+**GET /api/v1/statuses/:id**
 
 Returns status.
 
-**GET /api/accounts/:id**
+**GET /api/v1/accounts/:id**
 
 Returns account.
 
-**GET /api/accounts/:id/statuses**
+**GET /api/v1/accounts/:id/statuses**
 
 Returns statuses by user.
 
-**GET /api/accounts/:id/following**
+**GET /api/v1/accounts/:id/following**
 
 Returns users the given user is following.
 
-**GET /api/accounts/:id/followers**
+**GET /api/v1/accounts/:id/followers**
 
 Returns users the given user is followed by.
 
-**GET /api/accounts/relationships**
+**GET /api/v1/accounts/relationships**
 
 Returns relationships (following, followed by, blocking) of the current user to a list of given accounts.
 
@@ -72,50 +72,50 @@ Query parameters:
 
 ## Deleting a status
 
-**DELETE /api/statuses/:id**
+**DELETE /api/v1/statuses/:id**
 
 Returns an empty object.
 
 ## Reblogging a status
 
-**POST /api/statuses/:id/reblog**
+**POST /api/v1/statuses/:id/reblog**
 
 Returns a new status that wraps around the reblogged one.
 
 ## Unreblogging a status
 
-**POST /api/statuses/:id/unreblog**
+**POST /api/v1/statuses/:id/unreblog**
 
 Returns the status that used to be reblogged.
 
 ## Favouriting a status
 
-**POST /api/statuses/:id/favourite**
+**POST /api/v1/statuses/:id/favourite**
 
 Returns the target status.
 
 ## Unfavouriting a status
 
-**POST /api/statuses/:id/unfavourite**
+**POST /api/v1/statuses/:id/unfavourite**
 
 Returns the target status.
 
 ## Threads
 
-**GET /api/statuses/:id/context**
+**GET /api/v1/statuses/:id/context**
 
 Returns ancestors and descendants of the status.
 
 ## Following and unfollowing users
 
-**POST /api/accounts/:id/follow**  
-**POST /api/accounts/:id/unfollow**
+**POST /api/v1/accounts/:id/follow**  
+**POST /api/v1/accounts/:id/unfollow**
 
 Returns the updated relationship to the user.
 
 ## OAuth apps
 
-**POST /api/apps**
+**POST /api/v1/apps**
 
 Form data:
 
