@@ -50,6 +50,10 @@ Returns status.
 
 Returns account.
 
+**GET /api/v1/accounts/verify_credentials**
+
+Returns authenticated user's account.
+
 **GET /api/v1/accounts/:id/statuses**
 
 Returns statuses by user.
