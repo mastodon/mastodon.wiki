@@ -117,6 +117,13 @@ Returns ancestors and descendants of the status.
 
 Returns the updated relationship to the user.
 
+## Blocking and unblocking users
+
+**POST /api/v1/accounts/:id/block**  
+**POST /api/v1/accounts/:id/unblock**
+
+Returns the updated relationship to the user.
+
 ## OAuth apps
 
 **POST /api/v1/apps**
