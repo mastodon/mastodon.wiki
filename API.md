@@ -1,12 +1,13 @@
+# Methods
 ## Posting a new status
 
 **POST /api/v1/statuses**
 
 Form data:
 
-- status: The text of the status
-- in_reply_to_id (optional): local ID of the status you want to reply to
-- media_ids (optional): array of media IDs to attach to the status (maximum 4)
+- `status`: The text of the status
+- `in_reply_to_id` (optional): local ID of the status you want to reply to
+- `media_ids` (optional): array of media IDs to attach to the status (maximum 4)
 
 Returns the new status.
 
@@ -14,7 +15,7 @@ Returns the new status.
 
 Form data:
 
-- file: Image to be uploaded
+- `file`: Image to be uploaded
 
 Returns a media object with an ID that can be attached when creating a status (see above).
 
@@ -27,9 +28,9 @@ Returns statuses, most recent ones first. Home timeline is statuses from people 
 
 Query parameters:
 
-- max_id (optional): Skip statuses younger than ID (e.g. navigate backwards in time)
-- since_id (optional): Skip statuses older than ID (e.g. check for updates)
-- limit (optional, default 20): Return this many statuses
+- `max_id` (optional): Skip statuses younger than ID (e.g. navigate backwards in time)
+- `since_id` (optional): Skip statuses older than ID (e.g. check for updates)
+- `limit` (optional, default 20): Return this many statuses
 
 ## Following a remote user
 
@@ -69,11 +70,11 @@ Returns users the given user is followed by.
 
 **GET /api/v1/accounts/relationships**
 
-Returns relationships (following, followed by, blocking) of the current user to a list of given accounts.
+Returns relationships (`following`, `followed_by`, `blocking`) of the current user to a list of given accounts.
 
 Query parameters:
 
-- id (can be array): Account IDs
+- `id` (can be array): Account IDs
 
 ## Deleting a status
 
@@ -109,7 +110,7 @@ Returns the target status.
 
 **GET /api/v1/statuses/:id/context**
 
-Returns ancestors and descendants of the status.
+Returns `ancestors` and `descendants` of the status.
 
 ## Following and unfollowing users
 
@@ -131,7 +132,48 @@ Returns the updated relationship to the user.
 
 Form data:
 
-- client_name: Name of your application
-- redirect_uris: Where the user should be redirected after authorization (for no redirect, use `urn:ietf:wg:oauth:2.0:oob`)
+- `client_name`: Name of your application
+- `redirect_uris`: Where the user should be redirected after authorization (for no redirect, use `urn:ietf:wg:oauth:2.0:oob`)
 
 Creates a new OAuth app. Returns `id`, `client_id` and `client_secret` which can be used with [OAuth authentication in your 3rd party app](https://github.com/Gargron/mastodon/wiki/Testing-with-cURL).
+
+___
+
+# Entities
+
+## Status
+
+* `id`
+* `uri`
+* `url`
+* `account` - Account
+* `in_reply_to_id`
+* `reblog` - null or Status
+* `content`
+* `created_at`
+* `reblogs_count`
+* `favourites_count`
+* `reblogged`
+* `favourited`
+* `media_attachments` - array of:
+  * `url`
+  * `preview_url`
+  * `type`
+* `mentions` - array of:
+  * `url`
+  * `acct`
+  * `id`
+
+## Account
+
+* `id`
+* `username`
+* `acct`
+* `display_name`
+* `note`
+* `url`
+* `avatar`
+* `header`
+* `followers_count`
+* `following_count`
+* `statuses_count`
