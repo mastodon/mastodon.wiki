@@ -72,6 +72,10 @@ Returns users the given user is followed by.
 
 Returns relationships (`following`, `followed_by`, `blocking`) of the current user to a list of given accounts.
 
+**GET /api/v1/accounts/suggestions**
+
+Returns accounts that the system suggests the authenticated user to follow.
+
 Query parameters:
 
 - `id` (can be array): Account IDs
