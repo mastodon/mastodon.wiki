@@ -1,3 +1,7 @@
+# Available libraries
+
+- [For Ruby](https://github.com/Gargron/mastodon-api)
+
 # Methods
 ## Posting a new status
 
