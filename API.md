@@ -192,14 +192,16 @@ ___
 
 ## Account
 
-* `id`
-* `username`
-* `acct` - Equals username for local users, includes @domain for remote ones
-* `display_name`
-* `note` - Biography of user
-* `url` - URL of the user's profile page (can be remote)
-* `avatar` - URL to the avatar image
-* `header` - URL to the header image
-* `followers_count`
-* `following_count`
-* `statuses_count`
+| Attribute         | Description |
+|-------------------|-------------|
+| `id`              ||
+| `username`        ||
+| `acct`            | Equals username for local users, includes @domain for remote ones |
+| `display_name`    ||
+| `note`            | Biography of user |
+| `url`             | URL of the user's profile page (can be remote) |
+| `avatar`          | URL to the avatar image |
+| `header`          | URL to the header image |
+| `followers_count` ||
+| `following_count` ||
+| `statuses_count`  ||
