@@ -86,6 +86,15 @@ Query parameters:
 
 Returns accounts that the system suggests the authenticated user to follow.
 
+**GET /api/v1/accounts/search**
+
+Returns matching accounts. Will lookup an account remotely if the search term is in the username@domain format and not yet in the database.
+
+Query parameters:
+
+- `q`: what to search for
+- `limit`: maximum number of matching accounts to return
+
 ## Deleting a status
 
 **DELETE /api/v1/statuses/:id**
