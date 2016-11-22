@@ -160,6 +160,7 @@ Form data:
 
 - `client_name`: Name of your application
 - `redirect_uris`: Where the user should be redirected after authorization (for no redirect, use `urn:ietf:wg:oauth:2.0:oob`)
+- `scopes`: This can be a space-separated list of the following items: "read", "write" and "follow" (see [this page](https://github.com/Gargron/mastodon/wiki/OAuth-details) for details on what the scopes do)
 
 Creates a new OAuth app. Returns `id`, `client_id` and `client_secret` which can be used with [OAuth authentication in your 3rd party app](https://github.com/Gargron/mastodon/wiki/Testing-with-cURL).
 
