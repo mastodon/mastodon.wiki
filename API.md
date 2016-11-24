@@ -1,6 +1,7 @@
 # Available libraries
 
 - [For Ruby](https://github.com/Gargron/mastodon-api)
+- [For Python](https://github.com/halcy/Mastodon.py)
 
 # Methods
 ## Posting a new status
