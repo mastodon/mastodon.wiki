@@ -27,8 +27,8 @@ Returns a media object with an ID that can be attached when creating a status (s
 ## Retrieving a timeline
 
 **GET /api/v1/timelines/home**  
-**GET /api/v1/timelines/mentions**
-**GET /api/v1/timelines/public**
+**GET /api/v1/timelines/mentions**  
+**GET /api/v1/timelines/public**  
 **GET /api/v1/timelines/tag/:hashtag**
 
 Returns statuses, most recent ones first. Home timeline is statuses from people you follow, mentions timeline is all statuses that mention you. Public timeline is "whole known network", and the last is the hashtag timeline.
@@ -37,7 +37,12 @@ Query parameters:
 
 - `max_id` (optional): Skip statuses younger than ID (e.g. navigate backwards in time)
 - `since_id` (optional): Skip statuses older than ID (e.g. check for updates)
-- `limit` (optional, default 20): Return this many statuses
+
+## Notifications
+
+**GET /api/v1/notifications**
+
+Returns notifications for the authenticated user. Each notification has an `id`, a `type` (mention, reblog, favourite, follow), an `account` which it came *from*, and in case of mention, reblog and favourite also a `status`.
 
 ## Following a remote user
 
@@ -82,10 +87,6 @@ Returns relationships (`following`, `followed_by`, `blocking`) of the current us
 Query parameters:
 
 - `id` (can be array): Account IDs
-
-**GET /api/v1/accounts/suggestions**
-
-Returns accounts that the system suggests the authenticated user to follow.
 
 **GET /api/v1/accounts/search**
 
@@ -219,3 +220,7 @@ Mention:
 | `followers_count` ||
 | `following_count` ||
 | `statuses_count`  ||
+
+# Pagination
+
+API methods that return collections of items can return a `Link` header containing URLs for the `next` and `prev` pages. [Link header RFC](https://tools.ietf.org/html/rfc5988)
