@@ -3,6 +3,11 @@
 Regardless of whether you go with the Docker approach or not, here is an example Nginx server configuration:
 
 ```nginx
+map $http_upgrade $connection_upgrade {
+  default upgrade;
+  ''      close;
+}
+
 server {
   listen 443 ssl;
   server_name example.com;
