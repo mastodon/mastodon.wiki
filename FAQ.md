@@ -48,6 +48,6 @@ Features to limit interactions with strangers are planned (e.g. ignore notificat
 
 #### How do blocks work?
 
-Blocks prevent the blocked person from contacting you, i.e. their mentions, favourites, reblogs or any other interaction with you is hidden. You will not see replies to a blocked person, even if the reply mentions you. You will not see reblogs of posts by the blocked person. You *will* still see passing mentions of a blocked person ( mentions != replies).
+Blocks prevent the blocked person from contacting you, i.e. their mentions, favourites, reblogs or any other interaction with you is hidden. You will not see replies to a blocked person, even if the reply mentions you. You will not see reblogs of posts by the blocked person. You will not see passing mentions of a blocked person except in the public timelines.
 
 The blocked person does not get notified of your block. Their subscription to your feed is not revoked, feed is not hidden. Until private accounts exist, there's no point to it, here is why: Blocks do not federate. Even if they did, nothing stops a rouge person from coding an instance that ignores them. Enforcing blocks through hiding posts, *but only locally* would make federation less favorable and the mantra of this project is "local and remote users are treated equally in all features". Besides, notifying a blocked person of the block while still leaving vectors open will just lead to those vectors being used to gain access again. In my experience, shadowbanning is one of the more effective tools of moderation.
