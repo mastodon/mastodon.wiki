@@ -13,6 +13,8 @@ Form data:
 - `status`: The text of the status
 - `in_reply_to_id` (optional): local ID of the status you want to reply to
 - `media_ids` (optional): array of media IDs to attach to the status (maximum 4)
+- `sensitive` (optional): set this to mark the media of the status as NSFW
+- `unlisted` (optional): set this if you prefer that the status not appear on public or hashtag timelines
 
 Returns the new status.
 
