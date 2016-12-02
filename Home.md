@@ -14,5 +14,6 @@
 - [Production guide](/Gargron/mastodon/wiki/Production-guide)
 
 ### Contributing to Mastodon
+- [Sponsors](/Gargron/mastodon/wiki/Sponsors)
 - [Translate Mastodon in your language](/Gargron/mastodon/wiki/Translating)
 - [Report bugs and submit ideas](/Gargron/mastodon/issues)
