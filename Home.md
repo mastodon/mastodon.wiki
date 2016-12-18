@@ -9,6 +9,7 @@
 - [API documentation](/Gargron/mastodon/wiki/API)
 - [Testing the API with cURL](/Gargron/mastodon/wiki/Testing-with-cURL)
 - [OAuth details](/Gargron/mastodon/wiki/OAuth-details)
+- [Tips for app developers](/Gargron/mastodon/wiki/Tips-for-app-developers)
 
 ### Running Mastodon
 - [Production guide](/Gargron/mastodon/wiki/Production-guide)
