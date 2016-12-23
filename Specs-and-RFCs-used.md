@@ -1,5 +1,3 @@
-# Links to specs and RFCs implemented in Mastodon
-
 * [OStatus](https://www.w3.org/community/ostatus/wiki/images/9/93/OStatus_1.0_Draft_2.pdf)
 * [Salmon](http://www.salmon-protocol.org/salmon-protocol-summary)
 * [Portable Contacts](https://web.archive.org/web/20160305010620/http://portablecontacts.net/draft-spec.html)
