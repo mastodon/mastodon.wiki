@@ -3,6 +3,12 @@
 - [For Ruby](https://github.com/Gargron/mastodon-api)
 - [For Python](https://github.com/halcy/Mastodon.py)
 
+# Notes
+
+When an array parameter is mentioned, the Rails convention of specifying array parameters in query strings is meant. For example, a ruby array like `foo = [1, 2, 3]` can be encoded in the params as `foo[]=1&foo[]=2&foo[]=3`. Square brackets can be indexed but can also be empty.
+
+When a file parameter is mentioned, a form-encoded upload is expected.
+
 # Methods
 ## Posting a new status
 
@@ -14,7 +20,7 @@ Form data:
 - `in_reply_to_id` (optional): local ID of the status you want to reply to
 - `media_ids` (optional): array of media IDs to attach to the status (maximum 4)
 - `sensitive` (optional): set this to mark the media of the status as NSFW
-- `unlisted` (optional): set this if you prefer that the status not appear on public or hashtag timelines
+- `visibility` (optional): either `private`, `unlisted` or `public`
 
 Returns the new status.
 
