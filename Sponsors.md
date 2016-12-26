@@ -9,3 +9,4 @@ These people make the development of Mastodon possible through [Patreon](https:/
 **Thank you to the following people**
 
 - [Sophia Parks](https://mastodon.social/users/sophia)
+- [WelshPixie](https://mastodon.social/users/WelshPixie)
