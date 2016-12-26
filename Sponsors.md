@@ -1,5 +1,11 @@
 These people make the development of Mastodon possible through [Patreon](https://www.patreon.com/user?u=619786):
 
+**Extra special Patrons**
+
 - [World'sTallestLadder](https://mastodon.social/users/carcinoGeneticist)
 - [glocal](https://mastodon.social/users/glocal)
 - [Jimmy Tidey](https://mastodon.social/users/jimmytidey)
+
+**Thank you to the following people**
+
+- [Sophia Parks](https://mastodon.social/users/sophia)
