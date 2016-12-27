@@ -12,3 +12,4 @@ These people make the development of Mastodon possible through [Patreon](https:/
 - [WelshPixie](https://mastodon.social/users/WelshPixie)
 - [John Parker](https://mastodon.social/users/Middaparka)
 - [Christina Hendricks](https://mastodon.social/users/clhendricksbc)
+- [Jelle](http://jelv.nl)
