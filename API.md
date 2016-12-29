@@ -9,6 +9,13 @@
   - Retrieving notifications
   - Following a remote user
   - Fetching data
+  - Deleting a status
+  - Reblogging a status
+  - Favouriting a status
+  - Threads (status context)
+  - Who reblogged/favourited a status
+  - Following/unfollowing accounts
+  - Blocking/unblocking accounts
   - Creating OAuth apps
 - Entities
   - Status
@@ -168,7 +175,7 @@ Returns `ancestors` and `descendants` of the status.
 
 ## Who reblogged/favourited a status
 
-**GET /api/v1/statuses/:id/reblogged_by**
+**GET /api/v1/statuses/:id/reblogged_by**  
 **GET /api/v1/statuses/:id/favourited_by**
 
 Returns list of accounts.
