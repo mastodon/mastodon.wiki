@@ -92,14 +92,6 @@ Then you can proceed to install project dependencies:
     bundle install --deployment --without development test
     yarn install
 
-And setup the database for the first time, this will create the tables and basic data:
-
-    RAILS_ENV=production bundle exec rails db:setup
-
-Finally, pre-compile all CSS and JavaScript files:
-
-    RAILS_ENV=production bundle exec rails assets:precompile
-
 ## Configuration
 
 Then you have to configure your instance:
@@ -112,6 +104,16 @@ Fill in the important data, like host/port of the redis database, host/port/user
     rake secret
 
 To get a random string.
+
+## Setup
+
+And setup the database for the first time, this will create the tables and basic data:
+
+    RAILS_ENV=production bundle exec rails db:setup
+
+Finally, pre-compile all CSS and JavaScript files:
+
+    RAILS_ENV=production bundle exec rails assets:precompile
 
 ## Systemd
 
