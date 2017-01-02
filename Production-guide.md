@@ -64,6 +64,10 @@ It is recommended to create a special user for mastodon on the server (you could
 
     sudo apt-get install redis-server redis-tools
 
+## Postgres
+
+    sudo apt-get install postgresql postgresql-contrib
+
 ## Rbenv
 
 It is recommended to use rbenv (exclusively from the `mastodon` user) to install the desired Ruby version. Follow the guides to [install rbenv][1] and [rbenv-build][2] (I recommend checking the [prerequisites][3] for your system on the rbenv-build project and installing them beforehand, obviously outside the unprivileged `mastodon` user)
@@ -87,6 +91,10 @@ Then you can proceed to install project dependencies:
     gem install bundler
     bundle install --deployment --without development test
     yarn install
+
+And setup the database for the first time, this will create the tables and basic data:
+
+    bundle exec rails db:setup
 
 ## Systemd
 
