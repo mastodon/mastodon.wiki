@@ -96,6 +96,19 @@ And setup the database for the first time, this will create the tables and basic
 
     RAILS_ENV=production bundle exec rails db:setup
 
+## Configuration
+
+Then you have to configure your instance:
+
+    cp .env.production.sample .env.production
+    nano .env.production
+
+Fill in the important data, like your domain name, SMTP details (e.g. from Mailgun or equivalent transactional e-mail service, many have free tiers), whether you intend to use SSL, etc. If you need to generate secrets, you can use:
+
+    rake secret
+
+To get a random string.
+
 ## Systemd
 
 Example systemd configuration for the web workers, to be placed in `/etc/systemd/system/mastodon-web.service`:
