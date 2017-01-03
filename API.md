@@ -26,6 +26,7 @@
 
 - [For Ruby](https://github.com/Gargron/mastodon-api)
 - [For Python](https://github.com/halcy/Mastodon.py)
+- [For JavaScript](https://github.com/Zatnosk/libodonjs)
 
 # Notes
 
