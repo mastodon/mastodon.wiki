@@ -13,6 +13,7 @@
 
 ### Running Mastodon
 - [Production guide](/Gargron/mastodon/wiki/Production-guide)
+- [Development guide](/Gargron/mastodon/wiki/Contribution-guide)
 
 ### Contributing to Mastodon
 - [Sponsors](/Gargron/mastodon/wiki/Sponsors)
