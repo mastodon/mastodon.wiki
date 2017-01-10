@@ -16,3 +16,4 @@ These people make the development of Mastodon possible through [Patreon](https:/
 - [Christina Hendricks](https://mastodon.social/users/clhendricksbc)
 - [Jelle](http://jelv.nl)
 - [Martin Tithonium](https://mastodon.social/users/tithonium)
+- [Edward Saperia](https://nwspk.com)
