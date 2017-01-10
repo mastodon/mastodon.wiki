@@ -1,7 +1,5 @@
 **Don't use Docker to do development**. It's a quick way to get Mastodon running in production, it's **really really inconvenient for development**. Normally in Rails development environment you get hot reloading of backend code and on-the-fly compilation of assets like JS and CSS, but you lose those benefits by compiling a Docker image. If you want to contribute to Mastodon, it is worth it to simply set up a proper development environment.
 
-**If you're willing to install dependencies:**
-
 In fact, all you need is described in the [production guide](https://github.com/Gargron/mastodon/wiki/Production-guide), **with the following exceptions**. You **don't** need:
 
 - Nginx
@@ -9,8 +7,6 @@ In fact, all you need is described in the [production guide](https://github.com/
 - An `.env.production` file. If you need to set any environment variables, you can use an `.env` file
 - To prefix any commands with `RAILS_ENV=production` since the default environment is "development" anyway
 - Any cronjobs
-
-**Alternative: Vagrant. See README**
 
 The command to install project dependencies does not require any flags, i.e. simply
 
