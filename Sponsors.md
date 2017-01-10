@@ -6,6 +6,7 @@ These people make the development of Mastodon possible through [Patreon](https:/
 - [glocal](https://mastodon.social/users/glocal)
 - [Jimmy Tidey](https://mastodon.social/users/jimmytidey)
 - [Kurtis Rainbolt-Greene](https://mastodon.social/users/krainboltgreene)
+- [Kit Redgrave](https://socially.constructed.space/users/KitRedgrave)
 
 **Thank you to the following people**
 
