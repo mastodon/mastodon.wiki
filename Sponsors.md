@@ -5,6 +5,7 @@ These people make the development of Mastodon possible through [Patreon](https:/
 - [World'sTallestLadder](https://mastodon.social/users/carcinoGeneticist)
 - [glocal](https://mastodon.social/users/glocal)
 - [Jimmy Tidey](https://mastodon.social/users/jimmytidey)
+- [Kurtis Rainbolt-Greene](https://mastodon.social/users/krainboltgreene)
 
 **Thank you to the following people**
 
