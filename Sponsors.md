@@ -18,3 +18,4 @@ These people make the development of Mastodon possible through [Patreon](https:/
 - [Harris Bomberguy](https://mastodon.social/users/Hbomberguy)
 - [Martin Tithonium](https://mastodon.social/users/tithonium)
 - [Edward Saperia](https://nwspk.com)
+- [Yoz Grahame](http://yoz.com/)
