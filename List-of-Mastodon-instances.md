@@ -3,5 +3,7 @@
 * [cutie.space](https://cutie.space)
 * [on.vu](https://on.vu)
 * [animalliberation.social](https://animalliberation.social)
+* [socially.constructed.space](https://socially.constructed.space)
+* [epiktistes.com](https://epiktistes.com)
 
 Let me know if you start running one so I can add it to the list!
