@@ -10,7 +10,7 @@ These people make the development of Mastodon possible through [Patreon](https:/
 
 **Thank you to the following people**
 
-- [Sophia Parks](https://mastodon.social/users/sophia)
+- [Sophia Park](https://mastodon.social/users/sophia)
 - [WelshPixie](https://mastodon.social/users/WelshPixie)
 - [John Parker](https://mastodon.social/users/Middaparka)
 - [Christina Hendricks](https://mastodon.social/users/clhendricksbc)
