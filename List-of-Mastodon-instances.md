@@ -1,6 +1,5 @@
 * [mastodon.social](https://mastodon.social)
 * [social.tchncs.de](https://social.tchncs.de)
-* [cutie.space](https://cutie.space)
 * [on.vu](https://on.vu)
 * [animalliberation.social](https://animalliberation.social)
 * [socially.constructed.space](https://socially.constructed.space)
