@@ -25,3 +25,4 @@ These people make the development of Mastodon possible through [Patreon](https:/
 - [BirdMachine](https://mastodon.social/users/BirdMachine)
 - [Jessica Hayley](https://mastodon.social/users/jayhay)
 - [Niels Roesen Abildgaard](http://hypesystem.dk/)
+- [Zatnosk](https://github.com/Zatnosk)
